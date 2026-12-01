@@ -87,7 +87,7 @@ function Navbar() {
   }
 
   return (
-    <nav className="sticky top-0 z-50 border-b border-white/50 bg-white/95 shadow-sm backdrop-blur">
+    <nav className="student-navbar sticky top-0 z-50 border-b border-white/50 bg-white/95 shadow-sm backdrop-blur">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex min-h-[68px] items-center justify-between gap-3 py-3">
           <Link
