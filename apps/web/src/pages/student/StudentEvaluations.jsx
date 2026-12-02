@@ -42,7 +42,7 @@ function StudentEvaluations() {
     <>
       <Navbar />
 
-      <main className="min-h-screen bg-[#a69cf3] px-4 py-8 sm:px-6 lg:px-8">
+      <main className="student-area min-h-screen bg-[#a69cf3] px-4 py-8 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <header className="rounded-[22px] bg-white p-6 shadow-sm sm:p-8">
             <span className="inline-flex rounded-full bg-[#eeeaff] px-3 py-1 text-sm font-semibold text-[#6b59df]">

@@ -139,64 +139,211 @@
 }
 
 /* Remove o contorno exagerado dos campos */
-input:focus,
-textarea:focus,
-select:focus {
-  outline: none !important;
+input:focus:not(:focus-visible),
+textarea:focus:not(:focus-visible),
+select:focus:not(:focus-visible) {
+  outline: none;
   box-shadow: none;
 }
 
-/* Modo de alto contraste */
-html.alto-contraste body {
-  background-color: #000 !important;
-  color: #fff !important;
+
+/* Modo de alto contraste - área do aluno */
+html.alto-contraste .student-area {
+  background-color: #000000;
+  color: #ffffff;
 }
 
-html.alto-contraste body main,
-html.alto-contraste body section,
-html.alto-contraste body article,
-html.alto-contraste body nav,
-html.alto-contraste body header,
-html.alto-contraste body footer,
-html.alto-contraste body [role="menu"] {
-  background-color: #000 !important;
-  color: #fff !important;
-  border-color: #fff !important;
+/* Cartões, seções e menus */
+html.alto-contraste .student-area article,
+html.alto-contraste .student-area section,
+html.alto-contraste .student-area [role="menu"],
+html.alto-contraste .student-area [role="dialog"] {
+  background-color: #171717;
+  color: #ffffff;
+  border-color: #ffffff;
 }
 
-html.alto-contraste body p,
-html.alto-contraste body h1,
-html.alto-contraste body h2,
-html.alto-contraste body h3,
-html.alto-contraste body span,
-html.alto-contraste body label,
-html.alto-contraste body li {
-  color: #fff !important;
+/* Textos */
+html.alto-contraste .student-area :where(p, h1, h2, h3, h4, h5, h6,
+  span, label, li, strong, small) {
+  color: #ffffff;
 }
 
-html.alto-contraste body a,
-html.alto-contraste body button {
-  color: #ff0 !important;
-  border-color: #ff0 !important;
+/* Links */
+html.alto-contraste .student-area a {
+  color: #ffff00;
+  text-decoration-color: #ffff00;
 }
 
-html.alto-contraste body input,
-html.alto-contraste body textarea,
-html.alto-contraste body select {
-  background-color: #000 !important;
-  color: #fff !important;
-  border: 1px solid #fff !important;
+/* Botões */
+html.alto-contraste .student-area button {
+  background-color: #ffff00;
+  color: #000000;
+  border-color: #ffff00;
 }
 
-html.alto-contraste body input::placeholder,
-html.alto-contraste body textarea::placeholder {
-  color: #ccc !important;
+html.alto-contraste .student-area button:hover:not(:disabled) {
+  background-color: #e6e600;
+  border-color: #e6e600;
 }
 
-html.alto-contraste :focus-visible {
-  outline: 3px solid #ff0 !important;
+html.alto-contraste .student-area button:disabled {
+  background-color: #555555;
+  color: #cccccc;
+  border-color: #777777;
+  cursor: not-allowed;
+}
+
+/* Campos de formulário */
+html.alto-contraste .student-area input,
+html.alto-contraste .student-area textarea,
+html.alto-contraste .student-area select {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+html.alto-contraste .student-area input::placeholder,
+html.alto-contraste .student-area textarea::placeholder {
+  color: #cccccc;
+  opacity: 1;
+}
+
+/* Estados selecionados */
+html.alto-contraste .student-area [aria-selected="true"],
+html.alto-contraste .student-area [aria-pressed="true"],
+html.alto-contraste .student-area [data-state="active"] {
+  outline: 2px solid #ffff00;
+  outline-offset: 2px;
+}
+
+/* Mensagens de erro */
+html.alto-contraste .student-area [role="alert"] {
+  color: #ff8080;
+}
+
+/* Foco visível para navegação por teclado */
+html.alto-contraste .student-area :focus-visible {
+  outline: 3px solid #00ffff;
   outline-offset: 3px;
 }
+
+
+/* Modo de alto contraste - Navbar do aluno */
+html.alto-contraste .student-navbar {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* Marca EduQuest */
+html.alto-contraste .student-navbar strong {
+  background-color: #ffff00;
+  color: #000000;
+}
+
+html.alto-contraste .student-navbar a {
+  color: #ffff00;
+}
+
+/* Links de navegação */
+html.alto-contraste .student-navbar a[aria-current="page"] {
+  background-color: #ffff00;
+  color: #000000;
+}
+
+html.alto-contraste .student-navbar a:hover:not([aria-current="page"]) {
+  background-color: #333333;
+  color: #ffff00;
+}
+
+/* Identificação do estudante */
+html.alto-contraste .student-navbar>div span {
+  color: #ffffff;
+}
+
+/* Botão de abrir o menu */
+html.alto-contraste .student-navbar button[aria-haspopup="menu"] {
+  background-color: #ffff00;
+  color: #000000;
+  border-color: #ffff00;
+}
+
+html.alto-contraste .student-navbar button[aria-haspopup="menu"]:hover {
+  background-color: #e6e600;
+}
+
+/* Menu suspenso */
+html.alto-contraste .student-navbar [role="menu"] {
+  background-color: #171717;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+html.alto-contraste .student-navbar [role="menu"] p {
+  color: #ffffff;
+}
+
+html.alto-contraste .student-navbar [role="menu"] button {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: transparent;
+}
+
+html.alto-contraste .student-navbar [role="menu"] button:hover {
+  background-color: #333333;
+  color: #ffff00;
+}
+
+/* Indicador de alto contraste ativado */
+html.alto-contraste .student-navbar [role="menuitemcheckbox"][aria-checked="true"] {
+  color: #ffff00;
+}
+
+/* Opção sair */
+html.alto-contraste .student-navbar [role="menu"] button:last-child {
+  color: #ff8080;
+}
+
+/* Foco pelo teclado */
+html.alto-contraste .student-navbar :focus-visible {
+  outline: 3px solid #00ffff;
+  outline-offset: 3px;
+}
+
+
+/* Alto contraste - confirmação de saída */
+html.alto-contraste .student-exit-dialog {
+  background-color: #171717;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+html.alto-contraste .student-exit-dialog h2,
+html.alto-contraste .student-exit-dialog p {
+  color: #ffffff;
+}
+
+html.alto-contraste .student-exit-dialog button {
+  background-color: #ffff00;
+  color: #000000;
+  border: 1px solid #ffff00;
+}
+
+html.alto-contraste .student-exit-dialog button:hover {
+  background-color: #e6e600;
+}
+
+html.alto-contraste .student-exit-dialog button:focus-visible {
+  outline: 3px solid #00ffff;
+  outline-offset: 3px;
+}
+
+html.alto-contraste .student-exit-dialog>div:first-child {
+  background-color: #333333;
+  color: #ffff00;
+}
+
 
 /* Respeita a preferência por menos animações */
 @media (prefers-reduced-motion: reduce) {

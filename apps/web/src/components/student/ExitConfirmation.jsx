@@ -17,7 +17,7 @@ function ConfirmarSaida({ onCancelar, onConfirmar }) {
         aria-modal="true"
         aria-labelledby="titulo-confirmar-saida"
         aria-describedby="descricao-confirmar-saida"
-        className="my-auto w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl sm:p-8"
+        className="student-exit-dialog my-auto w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl sm:p-8"
       >
         <div className="mx-auto flex size-14 items-center justify-center rounded-full bg-red-50 text-red-600">
           <FiLogOut size={26} aria-hidden="true" />

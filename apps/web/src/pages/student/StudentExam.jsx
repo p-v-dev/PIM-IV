@@ -46,7 +46,7 @@ function Exam({ id }) {
 
   if (!avaliacao) {
     return (
-      <main className="min-h-screen bg-[#f6f5ff] px-4 py-10 text-[#252344]">
+      <main className="student-area min-h-screen bg-[#f6f5ff] px-4 py-10 text-[#252344]">
         <section className="mx-auto max-w-xl rounded-2xl bg-white p-8 shadow-sm">
           {erroCarga ? <><p role="alert">{erroCarga}</p><button type="button" onClick={() => { setErroCarga(""); setRecarregar((value) => value + 1); }} className="mt-5 rounded-xl bg-violet-600 px-5 py-3 font-semibold text-white">Tentar novamente</button></> : <p role="status">Carregando avaliação...</p>}
           <Link to="/avaliacoes" className="mt-5 block font-semibold text-violet-700">Voltar às avaliações</Link>
@@ -88,7 +88,7 @@ function Exam({ id }) {
 
   if (resultado) {
     return (
-      <main className="min-h-screen bg-[#f6f5ff] px-4 py-10 text-[#252344]">
+      <main className="student-area min-h-screen bg-[#f6f5ff] px-4 py-10 text-[#252344]">
         <section className="mx-auto max-w-xl rounded-2xl bg-white p-8 text-center shadow-sm">
           <FiCheckCircle className="mx-auto mb-4 text-5xl text-violet-600" />
           <h1 className="text-2xl font-bold">Avaliação finalizada!</h1>
@@ -128,7 +128,7 @@ function Exam({ id }) {
   }
 
   return (
-    <main className="min-h-screen bg-[#f6f5ff] px-4 py-6 text-[#252344] sm:px-8 sm:py-10">
+    <main className="student-area min-h-screen bg-[#f6f5ff] px-4 py-6 text-[#252344] sm:px-8 sm:py-10">
       <div className="mx-auto max-w-4xl">
         <Link
           to="/avaliacoes"
